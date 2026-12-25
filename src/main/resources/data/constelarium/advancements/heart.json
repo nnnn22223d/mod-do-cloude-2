@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "item": "constelarium:star_heart"
+  },
+  "frame": "challenge",
+  "title": {
+   "translate": "advancements.constelarium.heart"
+  },
+  "description": {
+   "translate": "advancements.constelarium.heart.desc"
+  }
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "constelarium:star_heart"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "parent": "constelarium:grimoire"
+}

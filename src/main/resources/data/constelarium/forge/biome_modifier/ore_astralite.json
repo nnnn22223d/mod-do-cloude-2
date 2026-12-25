@@ -1,0 +1,6 @@
+{
+ "type": "forge:add_features",
+ "biomes": "#minecraft:is_overworld",
+ "features": "constelarium:ore_astralite",
+ "step": "underground_ores"
+}

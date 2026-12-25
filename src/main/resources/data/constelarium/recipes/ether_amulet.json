@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " G ",
+  "G G",
+  " S "
+ ],
+ "key": {
+  "G": {
+   "item": "minecraft:gold_ingot"
+  },
+  "S": {
+   "item": "constelarium:astralite_shard"
+  }
+ },
+ "result": {
+  "item": "constelarium:ether_amulet",
+  "count": 1
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "cast": {
+  "subtitle": "subtitles.constelarium.cast",
+  "sounds": [
+   "constelarium:cast"
+  ]
+ },
+ "impact": {
+  "subtitle": "subtitles.constelarium.impact",
+  "sounds": [
+   "constelarium:impact"
+  ]
+ },
+ "dash": {
+  "subtitle": "subtitles.constelarium.dash",
+  "sounds": [
+   "constelarium:dash"
+  ]
+ },
+ "shield": {
+  "subtitle": "subtitles.constelarium.shield",
+  "sounds": [
+   "constelarium:shield"
+  ]
+ },
+ "heal": {
+  "subtitle": "subtitles.constelarium.heal",
+  "sounds": [
+   "constelarium:heal"
+  ]
+ },
+ "lens": {
+  "subtitle": "subtitles.constelarium.lens",
+  "sounds": [
+   "constelarium:lens"
+  ]
+ },
+ "vortex": {
+  "subtitle": "subtitles.constelarium.vortex",
+  "sounds": [
+   "constelarium:vortex"
+  ]
+ },
+ "meteor": {
+  "subtitle": "subtitles.constelarium.meteor",
+  "sounds": [
+   "constelarium:meteor"
+  ]
+ },
+ "explosion": {
+  "subtitle": "subtitles.constelarium.explosion",
+  "sounds": [
+   "constelarium:explosion"
+  ]
+ },
+ "charge": {
+  "subtitle": "subtitles.constelarium.charge",
+  "sounds": [
+   "constelarium:charge"
+  ]
+ },
+ "ritual": {
+  "subtitle": "subtitles.constelarium.ritual",
+  "sounds": [
+   "constelarium:ritual"
+  ]
+ },
+ "learn": {
+  "subtitle": "subtitles.constelarium.learn",
+  "sounds": [
+   "constelarium:learn"
+  ]
+ },
+ "fail": {
+  "subtitle": "subtitles.constelarium.fail",
+  "sounds": [
+   "constelarium:fail"
+  ]
+ },
+ "herald_ambient": {
+  "subtitle": "subtitles.constelarium.herald_ambient",
+  "sounds": [
+   "constelarium:herald_ambient"
+  ]
+ },
+ "herald_hurt": {
+  "subtitle": "subtitles.constelarium.herald_hurt",
+  "sounds": [
+   "constelarium:herald_hurt"
+  ]
+ },
+ "herald_death": {
+  "subtitle": "subtitles.constelarium.herald_death",
+  "sounds": [
+   "constelarium:herald_death"
+  ]
+ }
+}

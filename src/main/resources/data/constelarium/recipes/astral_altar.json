@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "SBS",
+  " O ",
+  "OOO"
+ ],
+ "key": {
+  "S": {
+   "item": "constelarium:astralite_shard"
+  },
+  "B": {
+   "item": "minecraft:book"
+  },
+  "O": {
+   "item": "minecraft:cobbled_deepslate"
+  }
+ },
+ "result": {
+  "item": "constelarium:astral_altar",
+  "count": 1
+ }
+}

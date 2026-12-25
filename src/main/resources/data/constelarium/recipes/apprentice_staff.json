@@ -1,0 +1,20 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "  S",
+  " T ",
+  "T  "
+ ],
+ "key": {
+  "S": {
+   "item": "constelarium:astralite_shard"
+  },
+  "T": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "constelarium:apprentice_staff",
+  "count": 1
+ }
+}

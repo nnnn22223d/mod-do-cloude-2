@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " H ",
+  "SAS",
+  " G "
+ ],
+ "key": {
+  "H": {
+   "item": "constelarium:star_heart"
+  },
+  "S": {
+   "item": "constelarium:astralite_shard"
+  },
+  "A": {
+   "item": "constelarium:apprentice_staff"
+  },
+  "G": {
+   "item": "minecraft:gold_block"
+  }
+ },
+ "result": {
+  "item": "constelarium:astral_staff",
+  "count": 1
+ }
+}

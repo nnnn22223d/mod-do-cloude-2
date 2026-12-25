@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "item": "constelarium:astralite_shard"
+  },
+  "frame": "task",
+  "title": {
+   "translate": "advancements.constelarium.root"
+  },
+  "description": {
+   "translate": "advancements.constelarium.root.desc"
+  },
+  "background": "minecraft:textures/block/deepslate.png"
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "constelarium:astralite_shard"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

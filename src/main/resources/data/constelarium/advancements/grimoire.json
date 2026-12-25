@@ -1,0 +1,29 @@
+{
+ "display": {
+  "icon": {
+   "item": "constelarium:grimoire"
+  },
+  "frame": "task",
+  "title": {
+   "translate": "advancements.constelarium.grimoire"
+  },
+  "description": {
+   "translate": "advancements.constelarium.grimoire.desc"
+  }
+ },
+ "criteria": {
+  "has": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "constelarium:grimoire"
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "parent": "constelarium:root"
+}
